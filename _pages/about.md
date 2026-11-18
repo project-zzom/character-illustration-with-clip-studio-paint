@@ -35,12 +35,14 @@ gallery:
 
 <figure><a href="{{ '/assets/images/cover/cover-front-ko.jpg' | relative_url }}" class="image-popup"><img src="{{ '/assets/images/cover/cover-front-ko-1170x1600.jpg' | relative_url }}" alt=""></a></figure>
 
-<a href="https://smartstore.naver.com/zzom/products/13721977179" target="_blank" class="btn btn--info btn--small link-shop">네이버 스마트스토어</a>
-<a href="https://store.kakao.com/zzom/products/777417650" target="_blank" class="btn btn--info btn--small link-shop">카카오 톡딜</a>
-<a href="https://toss.im/_m/nzTkuYfc" target="_blank" class="btn btn--info btn--small link-shop">토스 쇼핑</a>
-<a href="https://product.kyobobook.co.kr/detail/S000220922288" target="_blank" class="btn btn--info btn--small link-shop">교보문고</a>
-<a href="https://aladin.kr/p/HSYm7" target="_blank" class="btn btn--info btn--small link-shop">알라딘</a>
-<a href="https://link.yes24.com/a/LdF9SU3g2K" target="_blank" class="btn btn--info btn--small link-shop">Yes24</a>
+<p><a href="https://smartstore.naver.com/zzom/products/13721977179" target="_blank" class="btn btn--success btn--large link-shop">지금 구매하기 (네이버 스마트스토어)</a></p>
+
+<p>다른 판매처:
+<a href="https://store.kakao.com/zzom/products/777417650" target="_blank" class="link-shop">카카오 톡딜</a> ·
+<a href="https://toss.im/_m/nzTkuYfc" target="_blank" class="link-shop">토스 쇼핑</a> ·
+<a href="https://product.kyobobook.co.kr/detail/S000220922288" target="_blank" class="link-shop">교보문고</a> ·
+<a href="https://aladin.kr/p/HSYm7" target="_blank" class="link-shop">알라딘</a> ·
+<a href="https://link.yes24.com/a/LdF9SU3g2K" target="_blank" class="link-shop">Yes24</a></p>
 
 <figure class="align-center"><a href="{{ '/assets/images/cover/cover-spread.jpg' | relative_url }}" class="image-popup"><img src="{{ '/assets/images/cover/cover-spread-1600x541.jpg' | relative_url }}" alt=""></a></figure>
 
