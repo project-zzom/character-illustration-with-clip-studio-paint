@@ -78,7 +78,19 @@ gallery:
 ### 홍보 이미지
 
 <figure class="align-center"><a href="{{ '/assets/images/book-cover-clip-studio-paint-logo.png' | relative_url }}" class="image-popup"><img src="{{ '/assets/images/book-cover-clip-studio-paint-logo-1600x1200.jpg' | relative_url }}" alt=""></a></figure>
-<figure class="align-center"><a href="{{ '/assets/images/detail/detail page (clip studio paint).jpg' | relative_url }}" class="image-popup"><img src="{{ '/assets/images/detail/detail page (clip studio paint)-1080x26880.jpg' | relative_url }}" alt=""></a></figure>
+<figure class="align-center"><a href="{{ '/assets/images/detail/detail page (clip studio paint).jpg' | relative_url }}" class="image-popup">
+<img src="{{ '/assets/images/detail/detail page (clip studio paint)-01-1080x2486.jpg' | relative_url }}" alt="" width="1080" height="2486" loading="lazy" style="display:block;margin:0;border-radius:0">
+<img src="{{ '/assets/images/detail/detail page (clip studio paint)-02-1080x3007.jpg' | relative_url }}" alt="" width="1080" height="3007" loading="lazy" style="display:block;margin:0;border-radius:0">
+<img src="{{ '/assets/images/detail/detail page (clip studio paint)-03-1080x2571.jpg' | relative_url }}" alt="" width="1080" height="2571" loading="lazy" style="display:block;margin:0;border-radius:0">
+<img src="{{ '/assets/images/detail/detail page (clip studio paint)-04-1080x2961.jpg' | relative_url }}" alt="" width="1080" height="2961" loading="lazy" style="display:block;margin:0;border-radius:0">
+<img src="{{ '/assets/images/detail/detail page (clip studio paint)-05-1080x2415.jpg' | relative_url }}" alt="" width="1080" height="2415" loading="lazy" style="display:block;margin:0;border-radius:0">
+<img src="{{ '/assets/images/detail/detail page (clip studio paint)-06-1080x2343.jpg' | relative_url }}" alt="" width="1080" height="2343" loading="lazy" style="display:block;margin:0;border-radius:0">
+<img src="{{ '/assets/images/detail/detail page (clip studio paint)-07-1080x3033.jpg' | relative_url }}" alt="" width="1080" height="3033" loading="lazy" style="display:block;margin:0;border-radius:0">
+<img src="{{ '/assets/images/detail/detail page (clip studio paint)-08-1080x2688.jpg' | relative_url }}" alt="" width="1080" height="2688" loading="lazy" style="display:block;margin:0;border-radius:0">
+<img src="{{ '/assets/images/detail/detail page (clip studio paint)-09-1080x3410.jpg' | relative_url }}" alt="" width="1080" height="3410" loading="lazy" style="display:block;margin:0;border-radius:0">
+<img src="{{ '/assets/images/detail/detail page (clip studio paint)-10-1080x1966.jpg' | relative_url }}" alt="" width="1080" height="1966" loading="lazy" style="display:block;margin:0;border-radius:0">
+</a></figure>
+
 ### 관련 영상
 
 {% include video id="SqfNBF8E99Y" provider="youtube" %}
