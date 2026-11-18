@@ -17,12 +17,12 @@ minimal_mistakes_skin    : "default"
 # Site settings
 locale                   : "ko-KR"
 rtl                      : # true, false (default) # turns direction of the page into right to left for RTL languages
-title                    : 캐릭터 일러스트 강좌 with 프로크리에이트
+title                    : 캐릭터 일러스트 강좌 with 클립 스튜디오 페인트
 title_separator          : "-"
 subtitle                 : 도서 지원 페이지
 name                     : 프로젝트 ZZOM
 description: >- # this means to ignore newlines
-  번역서 '캐릭터 일러스트 강좌 with 프로크리에이트' 도서 지원 페이지입니다.
+  번역서 '캐릭터 일러스트 강좌 with 클립 스튜디오 페인트' 도서 지원 페이지입니다.
 logo                     : "assets/images/logo/zzom-logo-dark (48 x 48).png"
 breadcrumbs              : false
 copyright                : ZZOM
