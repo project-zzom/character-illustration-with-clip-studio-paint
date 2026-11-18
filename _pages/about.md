@@ -44,8 +44,6 @@ gallery:
 <a href="https://www.yes24.com/Product/Goods/139938349" target="_blank" class="btn btn--info btn--small link-shop">Yes24</a>
 -->
 
-{% include custom/affiliate.html %}
-
 <!--
 <a href="https://smartstore.naver.com/zzom/products/11203326459" target="_blank" class="btn btn--info btn--small link-shop">네이버 스마트스토어</a>
 <a href="https://store.kakao.com/zzom/products/459598383" target="_blank" class="btn btn--info btn--small link-shop">카카오 톡딜</a>
@@ -377,3 +375,5 @@ gallery:
 그렇게 매일 조금씩 그리기를 반복하다 보면 어느새 인스타툰도 그리고 웹툰에도 도전할 수 있을 겁니다. 
 
 ![logo]({{ site.url }}{{ site.baseurl }}/assets/images/logo/zzom-logo-dark (100 x 100).png){: .align-center}
+
+{% include custom/affiliate.html %}
