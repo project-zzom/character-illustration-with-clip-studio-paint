@@ -81,7 +81,6 @@ gallery:
 <figure class="align-center"><a href="{{ '/assets/images/detail/detail page (clip studio paint).jpg' | relative_url }}" class="image-popup"><img src="{{ '/assets/images/detail/detail page (clip studio paint)-1080x26880.jpg' | relative_url }}" alt=""></a></figure>
 ### 관련 영상
 
-{% include video id="XVa1bN0LnMw" provider="youtube" %}
 {% include video id="SqfNBF8E99Y" provider="youtube" %}
 {% include video id="c_iQdJf4ViE" provider="youtube" %}
 {% include video id="FYXs_X_h18k" provider="youtube" %}
