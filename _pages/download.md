@@ -3,15 +3,15 @@ permalink: /download/
 title: "다운로드"
 excerpt: "참고 자료를 다운로드 받으세요"
 header:
-  og_image: /assets/images/download/download-images.png
-  overlay_image: /assets/images/header/header-github-pages.png
+  og_image: /assets/images/download/download-images-1600x1199.jpg
+  overlay_image: /assets/images/header/header-github-pages-1280x500.jpg
   overlay_filter: 0.5
 toc: true
 toc_sticky: true
 ---
 ## 다운로드 파일
 
-{% include figure popup=true image_path="/assets/images/download/example-artwork.png" %}
+<figure><a href="{{ '/assets/images/download/example-artwork.png' | relative_url }}" class="image-popup"><img src="{{ '/assets/images/download/example-artwork-1600x900.jpg' | relative_url }}" alt=""></a></figure>
 
 다음과 같은 내용을 다운로드할 수 있습니다.
 

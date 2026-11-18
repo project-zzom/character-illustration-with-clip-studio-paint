@@ -48,7 +48,7 @@ facebook:
   username               : project.zzom
   app_id                 : 1333407193978535
   publisher              : https://www.facebook.com/project.zzom
-og_image                 : "/assets/images/cover/cover-front-ko.jpg"
+og_image                 : "/assets/images/cover/cover-front-ko-1170x1600.jpg"
 og_image_alt             : # Alt text for Open Graph/Twitter default site image
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles

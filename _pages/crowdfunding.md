@@ -3,8 +3,8 @@ permalink: /crowdfunding/
 title: "크라우드펀딩"
 excerpt: "쉽고 빠르게 디지털 페인팅 입문하기"
 header:
-  og_image: /assets/images/crowdfunding/crowdfunding-closed-1.png
-  overlay_image: /assets/images/header/header-github-pages.png
+  og_image: /assets/images/crowdfunding/crowdfunding-closed-1-1333x852.jpg
+  overlay_image: /assets/images/header/header-github-pages-1280x500.jpg
   overlay_filter: 0.5
 ---
 
@@ -12,9 +12,9 @@ header:
 
 크라우드펀딩은 <a href="https://tumblbug.com/clip-studio-paint" target="_blank">'텀블벅'</a>에서 진행되었습니다. 아쉽게도 달성률 25%로 목표를 달성하지 못했습니다.
 
-{% include figure popup=true image_path="/assets/images/crowdfunding/crowdfunding-book.png" %}
+<figure><a href="{{ '/assets/images/crowdfunding/crowdfunding-book.png' | relative_url }}" class="image-popup"><img src="{{ '/assets/images/crowdfunding/crowdfunding-book-1600x1016.jpg' | relative_url }}" alt=""></a></figure>
 
-{% include figure popup=true image_path="/assets/images/crowdfunding/crowdfunding-closed-1.png" %}
+<figure><a href="{{ '/assets/images/crowdfunding/crowdfunding-closed-1.png' | relative_url }}" class="image-popup"><img src="{{ '/assets/images/crowdfunding/crowdfunding-closed-1-1333x852.jpg' | relative_url }}" alt=""></a></figure>
 
 {% include figure popup=true image_path="/assets/images/crowdfunding/crowdfunding-closed-2.png" %}
 

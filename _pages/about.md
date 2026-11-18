@@ -3,8 +3,8 @@ permalink: /about/
 title: "도서 정보"
 excerpt: "구독자 40만 딥 블리자드의 클립 스튜디오 페인트 입문 강좌. 캐릭터 일러스트부터 움직이는 그림, 만화까지 한 권으로"
 header:
-  og_image: /assets/images/cover/cover-front-ko.jpg
-  overlay_image: /assets/images/header/header-github-pages.png
+  og_image: /assets/images/cover/cover-front-ko-1170x1600.jpg
+  overlay_image: /assets/images/header/header-github-pages-1280x500.jpg
   overlay_filter: 0.5
 toc: true
 toc_sticky: true
@@ -33,7 +33,7 @@ gallery:
 
 {% include video id="XVa1bN0LnMw" provider="youtube" %}
 
-{% include figure popup=true image_path="/assets/images/cover/cover-front-ko.jpg" %}
+<figure><a href="{{ '/assets/images/cover/cover-front-ko.jpg' | relative_url }}" class="image-popup"><img src="{{ '/assets/images/cover/cover-front-ko-1170x1600.jpg' | relative_url }}" alt=""></a></figure>
 
 <a href="https://smartstore.naver.com/zzom/products/13721977179" target="_blank" class="btn btn--info btn--small link-shop">네이버 스마트스토어</a>
 <a href="https://store.kakao.com/zzom/products/777417650" target="_blank" class="btn btn--info btn--small link-shop">카카오 톡딜</a>
@@ -42,7 +42,7 @@ gallery:
 <a href="https://aladin.kr/p/HSYm7" target="_blank" class="btn btn--info btn--small link-shop">알라딘</a>
 <a href="https://link.yes24.com/a/LdF9SU3g2K" target="_blank" class="btn btn--info btn--small link-shop">Yes24</a>
 
-{% include figure popup=true image_path="/assets/images/cover/cover-spread.jpg" %}{: .align-center}
+<figure class="align-center"><a href="{{ '/assets/images/cover/cover-spread.jpg' | relative_url }}" class="image-popup"><img src="{{ '/assets/images/cover/cover-spread-1600x541.jpg' | relative_url }}" alt=""></a></figure>
 
 {% include gallery %}
 
@@ -77,8 +77,8 @@ gallery:
 
 ### 홍보 이미지
 
-{% include figure popup=true image_path="/assets/images/book-cover-clip-studio-paint-logo.png" %}{: .align-center}
-{% include figure popup=true image_path="/assets/images/detail/detail page (clip studio paint).jpg" %}{: .align-center}
+<figure class="align-center"><a href="{{ '/assets/images/book-cover-clip-studio-paint-logo.png' | relative_url }}" class="image-popup"><img src="{{ '/assets/images/book-cover-clip-studio-paint-logo-1600x1200.jpg' | relative_url }}" alt=""></a></figure>
+<figure class="align-center"><a href="{{ '/assets/images/detail/detail page (clip studio paint).jpg' | relative_url }}" class="image-popup"><img src="{{ '/assets/images/detail/detail page (clip studio paint)-1080x26880.jpg' | relative_url }}" alt=""></a></figure>
 ### 관련 영상
 
 {% include video id="XVa1bN0LnMw" provider="youtube" %}
@@ -92,39 +92,39 @@ gallery:
 
 ### 미리보기
 
-{% include figure popup=true image_path="/assets/images/preview/preview-01.png" %}{: .align-center}
+<figure class="align-center"><a href="{{ '/assets/images/preview/preview-01.png' | relative_url }}" class="image-popup"><img src="{{ '/assets/images/preview/preview-01-1066x729.jpg' | relative_url }}" alt=""></a></figure>
 {% include figure popup=true image_path="/assets/images/preview/preview-02.png" %}{: .align-center}
 {% include figure popup=true image_path="/assets/images/preview/preview-03.png" %}{: .align-center}
-{% include figure popup=true image_path="/assets/images/preview/preview-04.png" %}{: .align-center}
-{% include figure popup=true image_path="/assets/images/preview/preview-05.png" %}{: .align-center}
-{% include figure popup=true image_path="/assets/images/preview/preview-06.png" %}{: .align-center}
-{% include figure popup=true image_path="/assets/images/preview/preview-07.png" %}{: .align-center}
-{% include figure popup=true image_path="/assets/images/preview/preview-08.png" %}{: .align-center}
-{% include figure popup=true image_path="/assets/images/preview/preview-09.png" %}{: .align-center}
-{% include figure popup=true image_path="/assets/images/preview/preview-10.png" %}{: .align-center}
-{% include figure popup=true image_path="/assets/images/preview/preview-11.png" %}{: .align-center}
-{% include figure popup=true image_path="/assets/images/preview/preview-12.png" %}{: .align-center}
-{% include figure popup=true image_path="/assets/images/preview/preview-13.png" %}{: .align-center}
-{% include figure popup=true image_path="/assets/images/preview/preview-14.png" %}{: .align-center}
-{% include figure popup=true image_path="/assets/images/preview/preview-15.png" %}{: .align-center}
-{% include figure popup=true image_path="/assets/images/preview/preview-16.png" %}{: .align-center}
-{% include figure popup=true image_path="/assets/images/preview/preview-17.png" %}{: .align-center}
-{% include figure popup=true image_path="/assets/images/preview/preview-18.png" %}{: .align-center}
-{% include figure popup=true image_path="/assets/images/preview/preview-19.png" %}{: .align-center}
-{% include figure popup=true image_path="/assets/images/preview/preview-20.png" %}{: .align-center}
-{% include figure popup=true image_path="/assets/images/preview/preview-21.png" %}{: .align-center}
-{% include figure popup=true image_path="/assets/images/preview/preview-22.png" %}{: .align-center}
-{% include figure popup=true image_path="/assets/images/preview/preview-23.png" %}{: .align-center}
-{% include figure popup=true image_path="/assets/images/preview/preview-24.png" %}{: .align-center}
-{% include figure popup=true image_path="/assets/images/preview/preview-25.png" %}{: .align-center}
-{% include figure popup=true image_path="/assets/images/preview/preview-26.png" %}{: .align-center}
-{% include figure popup=true image_path="/assets/images/preview/preview-27.png" %}{: .align-center}
+<figure class="align-center"><a href="{{ '/assets/images/preview/preview-04.png' | relative_url }}" class="image-popup"><img src="{{ '/assets/images/preview/preview-04-1066x729.jpg' | relative_url }}" alt=""></a></figure>
+<figure class="align-center"><a href="{{ '/assets/images/preview/preview-05.png' | relative_url }}" class="image-popup"><img src="{{ '/assets/images/preview/preview-05-1066x729.jpg' | relative_url }}" alt=""></a></figure>
+<figure class="align-center"><a href="{{ '/assets/images/preview/preview-06.png' | relative_url }}" class="image-popup"><img src="{{ '/assets/images/preview/preview-06-1066x729.jpg' | relative_url }}" alt=""></a></figure>
+<figure class="align-center"><a href="{{ '/assets/images/preview/preview-07.png' | relative_url }}" class="image-popup"><img src="{{ '/assets/images/preview/preview-07-1066x729.jpg' | relative_url }}" alt=""></a></figure>
+<figure class="align-center"><a href="{{ '/assets/images/preview/preview-08.png' | relative_url }}" class="image-popup"><img src="{{ '/assets/images/preview/preview-08-1066x729.jpg' | relative_url }}" alt=""></a></figure>
+<figure class="align-center"><a href="{{ '/assets/images/preview/preview-09.png' | relative_url }}" class="image-popup"><img src="{{ '/assets/images/preview/preview-09-1066x729.jpg' | relative_url }}" alt=""></a></figure>
+<figure class="align-center"><a href="{{ '/assets/images/preview/preview-10.png' | relative_url }}" class="image-popup"><img src="{{ '/assets/images/preview/preview-10-1066x729.jpg' | relative_url }}" alt=""></a></figure>
+<figure class="align-center"><a href="{{ '/assets/images/preview/preview-11.png' | relative_url }}" class="image-popup"><img src="{{ '/assets/images/preview/preview-11-1066x729.jpg' | relative_url }}" alt=""></a></figure>
+<figure class="align-center"><a href="{{ '/assets/images/preview/preview-12.png' | relative_url }}" class="image-popup"><img src="{{ '/assets/images/preview/preview-12-1066x729.jpg' | relative_url }}" alt=""></a></figure>
+<figure class="align-center"><a href="{{ '/assets/images/preview/preview-13.png' | relative_url }}" class="image-popup"><img src="{{ '/assets/images/preview/preview-13-1066x729.jpg' | relative_url }}" alt=""></a></figure>
+<figure class="align-center"><a href="{{ '/assets/images/preview/preview-14.png' | relative_url }}" class="image-popup"><img src="{{ '/assets/images/preview/preview-14-1066x729.jpg' | relative_url }}" alt=""></a></figure>
+<figure class="align-center"><a href="{{ '/assets/images/preview/preview-15.png' | relative_url }}" class="image-popup"><img src="{{ '/assets/images/preview/preview-15-1066x729.jpg' | relative_url }}" alt=""></a></figure>
+<figure class="align-center"><a href="{{ '/assets/images/preview/preview-16.png' | relative_url }}" class="image-popup"><img src="{{ '/assets/images/preview/preview-16-1066x729.jpg' | relative_url }}" alt=""></a></figure>
+<figure class="align-center"><a href="{{ '/assets/images/preview/preview-17.png' | relative_url }}" class="image-popup"><img src="{{ '/assets/images/preview/preview-17-1066x729.jpg' | relative_url }}" alt=""></a></figure>
+<figure class="align-center"><a href="{{ '/assets/images/preview/preview-18.png' | relative_url }}" class="image-popup"><img src="{{ '/assets/images/preview/preview-18-1066x729.jpg' | relative_url }}" alt=""></a></figure>
+<figure class="align-center"><a href="{{ '/assets/images/preview/preview-19.png' | relative_url }}" class="image-popup"><img src="{{ '/assets/images/preview/preview-19-1066x729.jpg' | relative_url }}" alt=""></a></figure>
+<figure class="align-center"><a href="{{ '/assets/images/preview/preview-20.png' | relative_url }}" class="image-popup"><img src="{{ '/assets/images/preview/preview-20-1066x729.jpg' | relative_url }}" alt=""></a></figure>
+<figure class="align-center"><a href="{{ '/assets/images/preview/preview-21.png' | relative_url }}" class="image-popup"><img src="{{ '/assets/images/preview/preview-21-1066x729.jpg' | relative_url }}" alt=""></a></figure>
+<figure class="align-center"><a href="{{ '/assets/images/preview/preview-22.png' | relative_url }}" class="image-popup"><img src="{{ '/assets/images/preview/preview-22-1066x729.jpg' | relative_url }}" alt=""></a></figure>
+<figure class="align-center"><a href="{{ '/assets/images/preview/preview-23.png' | relative_url }}" class="image-popup"><img src="{{ '/assets/images/preview/preview-23-1066x729.jpg' | relative_url }}" alt=""></a></figure>
+<figure class="align-center"><a href="{{ '/assets/images/preview/preview-24.png' | relative_url }}" class="image-popup"><img src="{{ '/assets/images/preview/preview-24-1066x729.jpg' | relative_url }}" alt=""></a></figure>
+<figure class="align-center"><a href="{{ '/assets/images/preview/preview-25.png' | relative_url }}" class="image-popup"><img src="{{ '/assets/images/preview/preview-25-1066x729.jpg' | relative_url }}" alt=""></a></figure>
+<figure class="align-center"><a href="{{ '/assets/images/preview/preview-26.png' | relative_url }}" class="image-popup"><img src="{{ '/assets/images/preview/preview-26-1066x729.jpg' | relative_url }}" alt=""></a></figure>
+<figure class="align-center"><a href="{{ '/assets/images/preview/preview-27.png' | relative_url }}" class="image-popup"><img src="{{ '/assets/images/preview/preview-27-1066x729.jpg' | relative_url }}" alt=""></a></figure>
 
 ## 원서 / 번역서 정보
 
 ■ 원서 정보
 
-{% include figure popup=true image_path="/assets/images/cover/cover-front-ja.jpg" %}{: .align-center}
+<figure class="align-center"><a href="{{ '/assets/images/cover/cover-front-ja.jpg' | relative_url }}" class="image-popup"><img src="{{ '/assets/images/cover/cover-front-ja-1000x1367.jpg' | relative_url }}" alt=""></a></figure>
 
 * 도서명: ディープブリザードの超入門講座
 * 부제: 初めてのCLIP STUDIO PAINT PRO編
@@ -133,7 +133,7 @@ gallery:
 
 ■ 번역서 정보
 
-{% include figure popup=true image_path="/assets/images/cover/cover-front-ko.jpg" %}{: .align-center}
+<figure class="align-center"><a href="{{ '/assets/images/cover/cover-front-ko.jpg' | relative_url }}" class="image-popup"><img src="{{ '/assets/images/cover/cover-front-ko-1170x1600.jpg' | relative_url }}" alt=""></a></figure>
 
 * 관칭/관제: 마왕 딥 블리자드가 알려주는
 * 도서명: 캐릭터 일러스트 강좌 with 클립 스튜디오 페인트
