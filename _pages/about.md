@@ -1,7 +1,7 @@
 ---
 permalink: /about/
 title: "도서 정보"
-excerpt: "쉽고 빠르게 디지털 페인팅에 입문하세요"
+excerpt: "구독자 40만 딥 블리자드의 클립 스튜디오 페인트 입문 강좌. 캐릭터 일러스트부터 움직이는 그림, 만화까지 한 권으로"
 header:
   og_image: /assets/images/cover/cover-front-ko.jpg
   overlay_image: /assets/images/header/header-github-pages.png
